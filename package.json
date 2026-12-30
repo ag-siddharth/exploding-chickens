@@ -1,0 +1,22 @@
+{
+  "name": "exploding-chickens",
+  "version": "1.0.0",
+  "description": "Exploding Chickens: an online card game with Classic and Party Pack modes, bots, and invite links.",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "5.3.0",
+    "socket.io": "4.8.4"
+  },
+  "devDependencies": {
+    "socket.io-client": "4.8.4"
+  },
+  "license": "MIT"
+}
